@@ -29,7 +29,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:cen
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.4}}
 h1{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:800;line-height:1.05;letter-spacing:-.03em;margin-bottom:1.5rem}
 h1 em{font-style:normal;background:linear-gradient(135deg,var(--accent),var(--accent2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-.hero-sub{font-family:var(--mono);font-size:.95rem;color:var(--muted);max-width:640px;margin:0 auto 2.5rem;line-height:1.8}
+.hero-sub{font-family:var(--mono);font-size:.95rem;color:var(--muted);max-width:700px;margin:0 auto 2.5rem;line-height:1.8}
 .hero-actions{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;margin-bottom:4rem}
 .btn-primary{display:inline-flex;align-items:center;gap:.5rem;background:var(--accent);color:#fff;padding:.85rem 2rem;border-radius:6px;font-family:var(--mono);font-size:.85rem;font-weight:500;text-decoration:none;transition:transform .2s,box-shadow .2s;box-shadow:0 0 30px rgba(99,102,241,.3)}
 .btn-primary:hover{transform:translateY(-2px);box-shadow:0 0 40px rgba(99,102,241,.5)}
@@ -137,7 +137,7 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem 2rem;max-width:1100p
     <li><a href="#solution">Solution</a></li>
     <li><a href="#validation">Validation</a></li>
     <li><a href="#demo">Demo</a></li>
-    <li><a href="#output">Output</a></li>
+    <li><a href="security.html">Security</a></li>
     <li><a href="#partners">Pricing</a></li>
     <li><a href="#contact" class="nav-cta">Request Access →</a></li>
   </ul>
@@ -148,7 +148,7 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem 2rem;max-width:1100p
   <div class="hero-content">
     <div class="hero-badge">AUTOMATED AI TRiSM & COMPLIANCE</div>
     <h1>Secure the <em>Sovereign AI</em><br>Frontier</h1>
-    <p class="hero-sub"> Deterministic 100% air-gapped compliance verification and automated technical evidence mapping for ISO/IEC 42001 & the EU AI Act.</p>
+    <p class="hero-sub">Deterministic 100% air-gapped compliance verification and automated technical evidence mapping for ISO/IEC 42001, NIST AI RMF, and the EU AI Act.</p>
     <div class="hero-actions">
       <a href="https://github.com/hama-tech/hama-tech-neural-sentinel-action" target="_blank" rel="noopener" class="btn-primary">View GitHub Action →</a>
       <a href="#contact" class="btn-secondary">Request 35-Day Evaluation</a>
@@ -178,8 +178,8 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem 2rem;max-width:1100p
   <div class="stats-row">
     <div class="stat-box"><span class="stat-num">&lt;60s</span><span class="stat-label">Scan Time</span></div>
     <div class="stat-box"><span class="stat-num">100%</span><span class="stat-label">Air-Gapped</span></div>
-    <div class="stat-box"><span class="stat-num">ISO</span><span class="stat-label">42001 Mapped</span></div>
-    <div class="stat-box"><span class="stat-num">EU</span><span class="stat-label">AI Act Ready</span></div>
+    <div class="stat-box"><span class="stat-num">ISO</span><span class="stat-label">27001 & 42001</span></div>
+    <div class="stat-box"><span class="stat-num">NIST</span><span class="stat-label">AI RMF Mapped</span></div>
   </div>
 </div>
 
@@ -220,7 +220,7 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem 2rem;max-width:1100p
     <div class="output-row">
       <div class="output-file">_audit_matrix.md</div>
       <div class="output-for">Auditors</div>
-      <div class="output-desc">Direct control mapping to ISO/IEC 27001:2022, ISO/IEC 42001, and EU AI Act.</div>
+      <div class="output-desc">Direct control mapping to ISO/IEC 27001:2022, ISO/IEC 42001, NIST AI RMF, and EU AI Act.</div>
     </div>
     <div class="output-row">
       <div class="output-file">_merged.json</div>
@@ -256,14 +256,13 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem 2rem;max-width:1100p
     <div class="feat-card">
       <div class="feat-icon">⚖️</div>
       <h3>Automated GRC Mapping</h3>
-      <p>Automatically translates AI-specific technical vulnerabilities into evidence mapped to critical ISO/IEC 27001:2022 (e.g., A.8.8, A.8.12) and ISO/IEC 42001 controls, ready for direct API ingestion into major GRC platforms.</p>
+      <p>Automatically translates AI-specific technical vulnerabilities into evidence mapped to critical ISO/IEC 27001:2022 (e.g., A.8.8, A.8.12), ISO/IEC 42001, and NIST AI RMF controls, ready for direct API ingestion into major GRC platforms.</p>
     </div>
   </div>
 </section>
 
 <hr class="full-divider">
 
-<!-- NEW VALIDATION SECTION INSERTED HERE -->
 <section class="section" id="validation">
   <div class="section-label">// credibility & validation</div>
   <h2 class="section-title">Validated by Science &<br>Industry Standards</h2>
@@ -273,7 +272,7 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem 2rem;max-width:1100p
     <div class="trust-card">
       <div class="trust-icon">📋</div>
       <h3>Framework-Aligned Compliance</h3>
-      <p>All technical outputs are strictly engineered to satisfy mandatory and emerging controls, including <strong>ISO/IEC 42001</strong> (AI Management Systems), <strong>EU AI Act</strong> (High-Risk AI System Requirements), <strong>ISO/IEC 27001</strong>, and <strong>MITRE ATLAS</strong>.</p>
+      <p>All technical outputs are strictly engineered to satisfy mandatory and emerging controls, including <strong>ISO/IEC 42001</strong> (AI Management Systems), <strong>NIST AI RMF</strong>, <strong>EU AI Act</strong> (High-Risk AI System Requirements), <strong>ISO/IEC 27001</strong>, and <strong>MITRE ATLAS</strong>.</p>
     </div>
     <div class="trust-card">
       <div class="trust-icon">🌐</div>
@@ -293,8 +292,8 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem 2rem;max-width:1100p
     </div>
   </div>
 </section>
+
 <hr class="full-divider">
-<!-- END NEW VALIDATION SECTION -->
 
 <section class="section" id="partners">
   <div class="section-label">// pricing & partners</div>
@@ -354,7 +353,7 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem 2rem;max-width:1100p
   <div class="enterprise-note">
     💼 <strong>Need Board-Level Technical Validation?</strong><br>
     For high-stakes enterprise or government submissions, partners can add a Neural Sentinel Technical Validation Review:<br>
-    • <strong>Automated Technical Readiness Report ($5,000 / engagement):</strong> A premium, vendor-signed summary of scan results mapped to ISO/IEC 42001 & EU AI Act.<br>
+    • <strong>Automated Technical Readiness Report ($5,000 / engagement):</strong> A premium, vendor-signed summary of scan results mapped to ISO/IEC 42001, NIST AI RMF, & EU AI Act.<br>
     • <strong>Expert-Led Architecture Review ($15,000 / engagement):</strong> Includes the Report plus a 1-hour technical walkthrough with a Neural Sentinel engineer to defend findings to auditors.<br>
     <em style="color:var(--dim)">*Note: Neural Sentinel provides automated technical evidence and readiness validation. It supports, but does not replace, formal certification by an accredited third-party conformity assessment body.</em>
   </div>
@@ -425,7 +424,7 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem 2rem;max-width:1100p
   <h2 class="section-title">Common questions</h2>
   <div class="faq-list">
     <div class="faq-item"><h3>Does Neural Sentinel send our code or prompts to the cloud?</h3><p>Absolutely not. Our core differentiator is the Enterprise Docker Appliance, which is 100% air-gapped. It runs locally within the client's own VPC or on-premise infrastructure. Zero data ever leaves your environment.</p></div>
-    <div class="faq-item"><h3>How is this different from standard SAST tools?</h3><p>Standard SAST looks for generic code flaws. Neural Sentinel is a deterministic compliance verifier purpose-built for AI architectures. It detects AI-specific structural vulnerabilities (e.g., excessive agency, unconstrained tool execution) and maps them directly to technical controls in frameworks like ISO/IEC 42001 and the EU AI Act.</p></div>
+    <div class="faq-item"><h3>How is this different from standard SAST tools?</h3><p>Standard SAST looks for generic code flaws. Neural Sentinel is a deterministic compliance verifier purpose-built for AI architectures. It detects AI-specific structural vulnerabilities (e.g., excessive agency, unconstrained tool execution) and maps them directly to technical controls in frameworks like ISO/IEC 42001, NIST AI RMF, and the EU AI Act.</p></div>
     <div class="faq-item"><h3>Can Neural Sentinel automatically push findings to our GRC platform?</h3><p>Yes. Our Boutique Agency and Enterprise MSSP tiers include automated, HMAC-SHA256 signed webhooks that push the <code>_merged.json</code> compliance evidence directly to platforms like Vanta, Drata, or Jira. Only the sanitized, signed JSON payload is transmitted.</p></div>
     <div class="faq-item"><h3>How does your partnership licensing work?</h3><p>We use a transparent "Platform + Client Block" model. You purchase a base tier (e.g., Boutique Agency at $4,900/yr) which includes the white-label Verifier and your first 3 Registered End-Clients. As you win new business, you simply add clients at $2,500/year each. We conduct an annual usage reconciliation to ensure partners are properly licensed for their scale.</p></div>
     <div class="faq-item"><h3>How do we start a partnership or evaluation?</h3><p>Step 1: Contact us using your work email to receive a <strong>35-day NFR (Not-For-Resale) evaluation key</strong>. This gives your technical team full access to validate the Docker appliance in your lab.<br>Step 2: Once validated, we discuss the best fit for your volume, whether that’s our Boutique Agency tier or our Enterprise MSSP tier, and get your first Registered End-Clients set up.</p></div>
@@ -450,6 +449,7 @@ footer{border-top:1px solid var(--border);padding:3rem 2rem 2rem;max-width:1100p
     </div>
     <div class="footer-col">
       <h4>Company</h4>
+      <a href="security.html">Security & Compliance</a>
       <a href="#contact">Contact</a>
       <a href="#" onclick="openModal('privacy'); return false;">Privacy Policy</a>
       <a href="#" onclick="openModal('terms'); return false;">Terms of Service</a>
